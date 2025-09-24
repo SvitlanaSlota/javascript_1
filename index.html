@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript_1</title>
+</head>
+<body>
+    <h1>Основні способи використання JavaScript</h1>
+    <p>JavaScript можна використовувати в HTML-файлах трьома основними способами:</p>
+    <h2>1. Внутрішній JavaScript</h2>
+    <p>Код пишеться безпосередньо в тезі <code>&lt;script&gt;</code> у тілі HTML-документа. Цей метод підходить для простих, невеликих скриптів.</p>
+    <h2>2. Вбудований JavaScript (Inline)</h2>
+    <p>Код додається в HTML-тег як значення атрибута, наприклад <code>onclick</code> або <code>onload</code>. Цей спосіб вважається застарілою практикою і його краще уникати, оскільки він змішує розмітку та логіку.</p>
+    <button onclick="alert('Привіт з вбудованого JS!');">Натисни тут</button>
+    <h2>3. Зовнішній JavaScript</h2>
+    <p>Це найпоширеніший та найкращий спосіб. Код зберігається в окремому файлі з розширенням <code>.js</code>, а потім підключається до HTML за допомогою тегу <code>&lt;script&gt;</code> з атрибутом <code>src</code>.</p>
+    <p>Саме цим способом ми і підключимо наш файл <code>script.js</code>, який буде виконувати інтерактивні завдання.</p>
+    <script src="script.js"></script>
+</body>
+</html>
